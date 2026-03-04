@@ -1,0 +1,6 @@
+@facilityBooking_HostAddress = http://localhost:5124
+
+GET {{facilityBooking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
